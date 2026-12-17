@@ -20,7 +20,7 @@ import Layout from "../layouts/home.astro";
 //    key-contacts.md), so the hero's "Information specialist by title ... and in practice"
 //    does NOT contradict the "Communications & Funding Program Manager" role below it.
 //  - Facts spot-checked against threads: Ubuntu 24.04 (ventures/context/infrastructure.md),
-//    4,839 entities / 122 wiki pages (live OpenBrain query 2026-10-23).
+//    8,000+ entities / 122 wiki pages (live OpenBrain count 2026-12-17: 8,131).
 //
 // !! "I work at the intersection of data, product, and communications." — the hero's
 // opening line. "At the intersection of" IS on the Never list in
@@ -57,7 +57,7 @@ const SYSTEMS: System[] = [
     chips: ["Hooks", "Permissions"],
   },
   {
-    n: "03", stat: "4,839", statLabel: "entities in the graph",
+    n: "03", stat: "8,000+", statLabel: "entities in the graph",
     title: "Personal Knowledge Graph",
     body: "Self-hosted memory on Postgres, with an LLM pipeline that turns raw captures into structure.",
     chips: ["Postgres", "MCP", "122 wiki pages"],
@@ -76,7 +76,7 @@ const TOOLKIT: Tool[] = [
     lede: "Claude Code is my daily driver, but the agentic system and personal knowledge assistant underneath it are model-agnostic, wired into a memory layer and a set of specialist agents that route my own research, content, and ops work.",
     points: [
       { k: "Claude Code", v: "80+ custom skills authored, hooks configuration, subagent orchestration, and multi-agent specialist routing across dev, content, research, and ops." },
-      { k: "MCP (Model Context Protocol)", v: "built and deployed a custom server (OpenBrain: 4,839 entities, 122 wiki pages, VPS-hosted worker on hourly cron), plus Asana, Gmail, Google Calendar/Drive, PubMed, and Postgres integrations." },
+      { k: "MCP (Model Context Protocol)", v: "built and deployed a custom server (OpenBrain: 8,000+ entities, 122 wiki pages, VPS-hosted worker on hourly cron), plus Asana, Gmail, Google Calendar/Drive, PubMed, and Postgres integrations." },
       { k: "n8n workflow automation", v: "PDF/DOCX ingestion pipeline, YouTube capture pipeline, newsletter routing." },
       { k: "Deterministic retrieval", v: "a custom retrieval index (pka_retrieve.py) with an OKF frontmatter spec, built for auditable recall over ad-hoc similarity search." },
       { k: "Anthropic Claude API / SDK", v: "direct API usage underlying all of the above." },
