@@ -23,11 +23,12 @@ interface Frontmatter {
   updatedFormatted?: string;
   tags?: string[];
   heroImage?: string;
+  hook?: string[];
   showHeroInArticle?: boolean;
 }
 
 const { frontmatter } = Astro.props as { frontmatter: Frontmatter };
-const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true } = frontmatter;
+const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook } = frontmatter;
 ---
 
 <Layout
@@ -47,6 +48,13 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
         </a>
 
         <h1 class="post-title rv">{title}</h1>
+
+        {hook && hook.length > 0 && (
+          <p class="post-hook rv">
+            <span class="hook-setup">{hook[0]}</span>
+            {hook[1] && <> <span class="hook-payoff">{hook[1]}</span></>}
+          </p>
+        )}
 
         {description && <p class="post-desc rv">{description}</p>}
 

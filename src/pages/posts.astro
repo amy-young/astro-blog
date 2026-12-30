@@ -21,6 +21,7 @@ interface Post {
     dateFormatted: string;
     tags?: string[];
     heroImage?: string;
+    hook?: string[];
   };
 }
 
@@ -65,6 +66,9 @@ const rest = sorted.filter((p) => p.slug !== featured?.slug);
           <div class="wr-feat-body">
             <div class="sh-label">Featured</div>
             <h2 class="feat-title">{featured.data.title}</h2>
+            {featured.data.hook && featured.data.hook.length > 0 && (
+              <p class="blog-hook wr-feat-hook">{featured.data.hook[0]}{featured.data.hook[1] && <> <strong>{featured.data.hook[1]}</strong></>}</p>
+            )}
             <p class="wr-feat-desc">{featured.data.description}</p>
             <div class="post-meta">
               <time class="post-date">{featured.data.dateFormatted}</time>
@@ -96,6 +100,9 @@ const rest = sorted.filter((p) => p.slug !== featured?.slug);
                 <div class="blog-body">
                   {post.data.tags && post.data.tags[0] && <div class="blog-cat">{post.data.tags[0]}</div>}
                   <div class="blog-title">{post.data.title}</div>
+                  {post.data.hook && post.data.hook.length > 0 && (
+                    <p class="blog-hook">{post.data.hook[0]}{post.data.hook[1] && <> <strong>{post.data.hook[1]}</strong></>}</p>
+                  )}
                   <div class="blog-meta">{post.data.dateFormatted}</div>
                 </div>
               </a>

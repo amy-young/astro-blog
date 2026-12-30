@@ -277,6 +277,9 @@ const homeWriting = (await getCollection("post"))
             <div class="blog-body">
               {post.data.tags && post.data.tags[0] && <div class="blog-cat">{post.data.tags[0]}</div>}
               <div class="blog-title">{post.data.title}</div>
+              {post.data.hook && post.data.hook.length > 0 && (
+                <p class="blog-hook">{post.data.hook[0]}{post.data.hook[1] && <> <strong>{post.data.hook[1]}</strong></>}</p>
+              )}
               <div class="blog-meta">{post.data.dateFormatted}</div>
             </div>
           </a>

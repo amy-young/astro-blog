@@ -501,6 +501,9 @@
     .blog-body { padding: 16px 18px 20px; }
     .blog-cat   { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; }
     .blog-title { font-size: .95rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.38; color: var(--ink); margin-bottom: 10px; }
+    .blog-hook  { font-size: .82rem; line-height: 1.5; color: var(--ink-3); margin: -4px 0 10px; }
+    .blog-hook strong { font-weight: 700; color: var(--ink-2); }
+    .wr-feat-hook { font-size: 1rem; margin: 0 0 12px; }
     .blog-meta  { font-size: .72rem; color: var(--ink-4); font-weight: 500; }
 
     /* =============================================
@@ -1243,6 +1246,11 @@
       letter-spacing: -.035em; line-height: 1.08;
       margin: 0 0 16px; text-wrap: balance;
     }
+    /* Post hook (optional frontmatter `hook`): the two-line thesis that used to live
+       inside hero images, as real text. Light setup, bold payoff, like the heroes. */
+    .post-hook { font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.35; letter-spacing: -.015em; color: var(--accent); margin: 0 0 14px; text-wrap: balance; }
+    .post-hook .hook-setup  { font-weight: 300; }
+    .post-hook .hook-payoff { font-weight: 700; }
     .post-desc { font-size: clamp(1rem, 1.4vw, 1.12rem); line-height: 1.65; color: var(--ink-3); margin: 0 0 22px; }
     .post-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; padding-top: 18px; border-top: 1px solid var(--border); }
     .post-date { font-size: .82rem; font-weight: 600; color: var(--ink-3); font-variant-numeric: tabular-nums; }

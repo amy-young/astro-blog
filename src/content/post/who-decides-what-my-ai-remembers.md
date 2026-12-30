@@ -4,7 +4,8 @@ title: Who decides what my AI remembers?
 description: "Two recent critiques of Claude Code's auto-memory say the defaults pile up stale instructions that get treated as current. They're right. Here's how my system decides what gets remembered, the two places it was weakest, and what my first audit turned up."
 dateFormatted: Nov 2, 2026
 tags: ["Memory", "Context Engineering", "PKA System", "Claude Code"]
-heroImage: /assets/images/posts/who-decides-what-my-ai-remembers-hero.webp
+heroImage: /assets/images/posts/who-decides-what-my-ai-remembers-hero-v2.webp
+hook: ["AI memory can go stale.", "Build a way to catch it."]
 ---
 
 This article started with a simple question to my system: where did we leave off?

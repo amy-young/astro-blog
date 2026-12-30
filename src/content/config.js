@@ -26,6 +26,10 @@ const postCollection = defineCollection({
 		// (e.g. an in-body architecture diagram) — heroImage still drives the /posts
 		// and homepage cards, just not layouts/post.astro's .prj-hero.
 		showHeroInArticle: z.boolean().optional(),
+		// Optional two-line thesis (setup, payoff), shown as real text on the post page
+		// and on cards. Carries the hook that used to be painted into hero images, so
+		// illustrated heroes can stay wordless (added 2026-12-30).
+		hook: z.array(z.string()).min(1).max(2).optional(),
 	}),
 });
 
