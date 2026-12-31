@@ -4,7 +4,13 @@ title: The cheapest part of my loop never calls a model
 description: "Loop engineering got named in June, and the bill arrived two months later. Here's the loop I actually run every day, and my fix for what makes loops expensive: get everything that never needed a decision off the model."
 dateFormatted: Sep 8, 2026
 tags: ["Loop Engineering", "AI Agents", "PKA System", "Claude Code", "Automation"]
-heroImage: /assets/images/posts/the-cheapest-part-of-my-loop-never-calls-a-model-hero.webp
+heroImage: /assets/images/posts/the-cheapest-part-of-my-loop-never-calls-a-model-hero-v2.webp
+showHeroInArticle: false
+headerImage:
+  src: /assets/images/posts/the-cheapest-part-of-my-loop-never-calls-a-model-header-v1.webp
+  alt: "Rules go in a hook. Judgment to the model. A woman at a desk studies a gold gem beside a lavender marble loop that sorts green and coral marbles into two cups."
+  width: 1600
+  height: 582
 hook: ["Rules go in a hook.", "Judgment to the model."]
 ---
 

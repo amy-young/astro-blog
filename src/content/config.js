@@ -32,6 +32,11 @@ const postCollection = defineCollection({
 		hook: z.array(z.string()).min(1).max(2).optional(),
 		// Optional figure shown in the post header, between the description and the date.
 		headerFigure: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional() }).optional(),
+		// Optional title banner: a wide image with the title (and hook) painted in, shown at
+		// the top of the post page in place of the text title and hook. The <h1> stays in
+		// the DOM, visually hidden. heroImage stays the wordless card for /posts, the
+		// homepage and og:image (trial on the cheapest-part post, 2026-12-31).
+		headerImage: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional() }).optional(),
 	}),
 });
 

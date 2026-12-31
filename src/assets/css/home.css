@@ -1233,6 +1233,13 @@
        long-form templates and duplicating it under a second prefix would give the site
        two header idioms for one job. */
     .post-head { max-width: 68ch; margin-bottom: clamp(28px, 4vw, 44px); }
+    /* Title banner (optional frontmatter `headerImage`): runs the full content width;
+       the text below it keeps the 68ch measure. */
+    .post-head.has-banner { max-width: none; }
+    .post-head.has-banner > :not(.post-banner) { max-width: 68ch; }
+    .post-banner { margin: 0 0 clamp(20px, 3vw, 30px); }
+    .post-banner img { display: block; width: 100%; height: auto; border-radius: 14px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
     .post-back {
       display: inline-flex; align-items: center; gap: 7px;
       font-size: .805rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;

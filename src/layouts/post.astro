@@ -26,10 +26,11 @@ interface Frontmatter {
   hook?: string[];
   headerFigure?: { src: string; alt: string; width?: number; height?: number };
   showHeroInArticle?: boolean;
+  headerImage?: { src: string; alt: string; width?: number; height?: number };
 }
 
 const { frontmatter } = Astro.props as { frontmatter: Frontmatter };
-const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook, headerFigure } = frontmatter;
+const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook, headerFigure, headerImage } = frontmatter;
 ---
 
 <Layout
@@ -42,15 +43,21 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
   <article class="sec">
     <div class="wrap">
 
-      <header class="post-head">
+      <header class:list={["post-head", { "has-banner": headerImage }]}>
         <a class="post-back rv" href="/posts">
           <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
           Writing
         </a>
 
-        <h1 class="post-title rv">{title}</h1>
+        {headerImage && (
+          <figure class="post-banner rv">
+            <img src={headerImage.src} alt={headerImage.alt} width={headerImage.width} height={headerImage.height} loading="eager" decoding="async" />
+          </figure>
+        )}
 
-        {hook && hook.length > 0 && (
+        <h1 class:list={["post-title", headerImage ? "sr-only" : "rv"]}>{title}</h1>
+
+        {!headerImage && hook && hook.length > 0 && (
           <p class="post-hook rv">
             <span class="hook-setup">{hook[0]}</span>
             {hook[1] && <> <span class="hook-payoff">{hook[1]}</span></>}
