@@ -501,6 +501,8 @@
     .blog-body { padding: 16px 18px 20px; }
     .blog-cat   { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; }
     .blog-title { font-size: .95rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.38; color: var(--ink); margin-bottom: 10px; }
+    .post-head-figure { margin: 4px 0 22px; }
+    .post-head-figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
     .blog-hook  { font-size: .82rem; line-height: 1.5; color: var(--ink-3); margin: -4px 0 10px; }
     .blog-hook strong { font-weight: 700; color: var(--ink-2); }
     .wr-feat-hook { font-size: 1rem; margin: 0 0 12px; }

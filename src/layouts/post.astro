@@ -24,11 +24,12 @@ interface Frontmatter {
   tags?: string[];
   heroImage?: string;
   hook?: string[];
+  headerFigure?: { src: string; alt: string; width?: number; height?: number };
   showHeroInArticle?: boolean;
 }
 
 const { frontmatter } = Astro.props as { frontmatter: Frontmatter };
-const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook } = frontmatter;
+const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook, headerFigure } = frontmatter;
 ---
 
 <Layout
@@ -57,6 +58,14 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
         )}
 
         {description && <p class="post-desc rv">{description}</p>}
+
+        {headerFigure && (
+          <figure class="post-head-figure rv">
+            <a href={headerFigure.src} target="_blank" rel="noopener" aria-label="Open the diagram full size">
+              <img src={headerFigure.src} alt={headerFigure.alt} width={headerFigure.width} height={headerFigure.height} loading="eager" decoding="async" />
+            </a>
+          </figure>
+        )}
 
         <div class="post-meta rv">
           {dateFormatted && (

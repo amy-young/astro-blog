@@ -30,6 +30,8 @@ const postCollection = defineCollection({
 		// and on cards. Carries the hook that used to be painted into hero images, so
 		// illustrated heroes can stay wordless (added 2026-12-30).
 		hook: z.array(z.string()).min(1).max(2).optional(),
+		// Optional figure shown in the post header, between the description and the date.
+		headerFigure: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional() }).optional(),
 	}),
 });
 

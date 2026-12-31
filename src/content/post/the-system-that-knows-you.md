@@ -7,6 +7,11 @@ updatedFormatted: Oct 22, 2026
 tags: ["Claude Code", "AI Agents", "Obsidian", "n8n", "Postgres", "Self-hosted"]
 heroImage: /assets/images/posts/the-system-that-knows-you-hero.webp
 showHeroInArticle: false
+headerFigure:
+  src: /assets/images/posts/the-system-that-knows-you-knowledge-flow.svg
+  alt: "My personal knowledge system in five steps: capture voice notes, documents and videos; process them by summarizing and filtering out duplicates; store files in folders and thoughts in OpenBrain; synthesize related ideas into wiki pages and briefs; retrieve notes by keyword or meaning. One system for work, ventures and life."
+  width: 1200
+  height: 650
 ---
 
 For most of my career, I've been an entrepreneur, executing projects for clients by finding and working with great people.
@@ -60,10 +65,6 @@ I'm a committed open-source advocate. If I can self-host a high-quality, well-su
 This is the part that matters most, and the part that's hardest to explain until you've experienced it.
 
 Every meeting I have is logged. Every conversation with my AI agent is captured. Every platform decision, every research thread, every insight worth keeping, it goes into the system. OpenBrain stores it. The wiki synthesizes it into connected, navigable pages you can actually read and reference, not just search. Thread files track where each project stands.
-
-<figure>
-<a href="/assets/images/posts/the-system-that-knows-you-knowledge-flow.svg" target="_blank" rel="noopener" aria-label="Open the knowledge flow diagram full size"><img src="/assets/images/posts/the-system-that-knows-you-knowledge-flow.svg" alt="My personal knowledge system in five steps: capture voice notes, documents and videos; process them by summarizing and filtering out duplicates; store files in folders and thoughts in OpenBrain; synthesize related ideas into wiki pages and briefs; retrieve notes by keyword or meaning. One system for work, ventures and life." width="1200" height="650" loading="lazy" decoding="async" /></a>
-</figure>
 
 The system doesn't just remember what I told it. It builds on it. Each session starts with more context than the last. Decisions I made six months ago inform decisions I'm making today. Research I did for one project surfaces when it's relevant to another. The knowledge connects, and the connections compound.
 
