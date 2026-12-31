@@ -5,6 +5,7 @@ description: "Loop engineering got named in June, and the bill arrived two month
 dateFormatted: Sep 8, 2026
 tags: ["Loop Engineering", "AI Agents", "PKA System", "Claude Code", "Automation"]
 heroImage: /assets/images/posts/the-cheapest-part-of-my-loop-never-calls-a-model-hero.webp
+hook: ["Rules go in a hook.", "Judgment to the model."]
 ---
 
 Loop engineering got its name in June. Boris Cherny, who leads Claude Code at Anthropic, put it plainly: "I don't prompt Claude anymore. I have loops running that prompt Claude and figuring out what to do. My job is to write loops." Addy Osmani, an engineering lead at Google Chrome, wrote [the essay that named the practice](https://addyosmani.com/blog/loop-engineering/) a few days later. The lineage people settled on runs prompt engineering, then context engineering, then harness engineering, then loops: the harness on a timer, spawning helpers, feeding itself.
