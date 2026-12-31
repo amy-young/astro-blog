@@ -1,11 +1,11 @@
 ---
 layout: ../../layouts/post.astro
-title: What Does It Take to Build an Agentic System, and Where Are Teams Getting Stuck?
+title: The three layers most AI agent builds skip
 description: The AI agent stack has a five-layer reference architecture now, and most teams only build the first two. Where the other three layers go missing, and what it costs when they do.
 dateFormatted: Jul 20, 2026
 tags: ["AI Agents", "Agent Architecture", "AI Training", "Evaluation"]
 heroImage: /assets/images/posts/what-does-it-take-to-build-an-agentic-system-hero.webp
-hook: ["Trust is built", "one layer at a time."]
+hook: ["Build the boring parts", "on purpose."]
 ---
 
 What does it actually take to build a system you can trust with an AI agent, not a demo, a system? A month of AI tooling releases points to an answer. Microsoft shipped "Agent 365," an observability and trust layer that has nothing to do with generating text. Google built a "Knowledge Catalog" for the same reason. A wave of eval platforms, Langfuse, LangSmith, Arize, went from developer niche to first-class purchase line item in the same stretch of weeks. Read individually, this looks like ordinary tooling churn. Read together, it sketches a five-part answer: agent, tools, memory, evaluation, governance.
