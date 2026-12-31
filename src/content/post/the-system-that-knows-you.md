@@ -61,6 +61,10 @@ This is the part that matters most, and the part that's hardest to explain until
 
 Every meeting I have is logged. Every conversation with my AI agent is captured. Every platform decision, every research thread, every insight worth keeping, it goes into the system. OpenBrain stores it. The wiki synthesizes it into connected, navigable pages you can actually read and reference, not just search. Thread files track where each project stands.
 
+<figure>
+<a href="/assets/images/posts/the-system-that-knows-you-knowledge-flow.svg" target="_blank" rel="noopener" aria-label="Open the knowledge flow diagram full size"><img src="/assets/images/posts/the-system-that-knows-you-knowledge-flow.svg" alt="My personal knowledge system in five steps: capture voice notes, documents and videos; process them by summarizing and filtering out duplicates; store files in folders and thoughts in OpenBrain; synthesize related ideas into wiki pages and briefs; retrieve notes by keyword or meaning. One system for work, ventures and life." width="1200" height="650" loading="lazy" decoding="async" /></a>
+</figure>
+
 The system doesn't just remember what I told it. It builds on it. Each session starts with more context than the last. Decisions I made six months ago inform decisions I'm making today. Research I did for one project surfaces when it's relevant to another. The knowledge connects, and the connections compound.
 
 That flywheel is why this is a long-term investment, not a setup project. The value isn't in what the system does on day one. It's in what it becomes after a year of consistent use.
