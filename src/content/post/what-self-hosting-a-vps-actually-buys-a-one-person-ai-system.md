@@ -5,7 +5,7 @@ description: Project management, automation, and memory don't have to live in fi
 dateFormatted: Aug 17, 2026
 tags: ["Self-Hosted Infrastructure", "VPS", "PKA System", "AI Agents", "Docker"]
 heroImage: /assets/images/posts/what-self-hosting-a-vps-actually-buys-a-one-person-ai-system-hero.webp
-hook: ["One server, one bill.", "Not five subscriptions."]
+hook: ["A home for my agent", "that never clocks out."]
 ---
 
 A personal AI operating system needs a handful of things running all the time: somewhere to track tasks, somewhere automations fire on a schedule, somewhere a knowledge base lives that's more than a folder of notes, somewhere an agent like Claude Code can keep working when the laptop is closed. The easy path is a subscription for each: a task app, an automation platform, a bookmarking tool, a notes app. It's convenient, and it adds up to your workflows and your history scattered across five companies' databases, none of which talk to each other, all billing monthly.
