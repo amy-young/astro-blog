@@ -6,6 +6,7 @@ dateFormatted: Aug 3, 2026
 updatedFormatted: Oct 22, 2026
 tags: ["Claude Code", "AI Agents", "Obsidian", "n8n", "Postgres", "Self-hosted"]
 heroImage: /assets/images/posts/the-system-that-knows-you-hero.webp
+hook: ["Less like software.", "More like a colleague."]
 showHeroInArticle: false
 headerFigure:
   src: /assets/images/posts/the-system-that-knows-you-knowledge-flow.svg
