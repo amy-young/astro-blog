@@ -5,7 +5,7 @@ description: I started building this because I was intrigued by what AI made pos
 dateFormatted: Aug 3, 2026
 updatedFormatted: Oct 22, 2026
 tags: ["Claude Code", "AI Agents", "Obsidian", "n8n", "Postgres", "Self-hosted"]
-heroImage: /assets/images/posts/pka-system-pipeline.webp
+heroImage: /assets/images/posts/the-system-that-knows-you-hero.webp
 showHeroInArticle: false
 ---
 
