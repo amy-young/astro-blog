@@ -5,6 +5,7 @@ description: "What building my own AI engineering department taught me about tru
 dateFormatted: Dec 30, 2026
 tags: ["Software Factory", "AI Agents", "Claude Code", "Testing", "Archon"]
 heroImage: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-hero.webp
+hook: ["Automate the work.", "Keep the judgment."]
 ---
 
 
