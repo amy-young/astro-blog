@@ -36,7 +36,9 @@ const postCollection = defineCollection({
 		// the top of the post page in place of the text title and hook. The <h1> stays in
 		// the DOM, visually hidden. heroImage stays the wordless card for /posts, the
 		// homepage and og:image (trial on the cheapest-part post, 2026-12-31).
-		headerImage: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional() }).optional(),
+		// mobileSrc: optional portrait version served at 600px wide and under, where the
+		// wide banner's painted hook drops below a readable size.
+		headerImage: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional(), mobileSrc: z.string().optional(), mobileWidth: z.number().optional(), mobileHeight: z.number().optional() }).optional(),
 	}),
 });
 

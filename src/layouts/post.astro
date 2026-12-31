@@ -26,7 +26,7 @@ interface Frontmatter {
   hook?: string[];
   headerFigure?: { src: string; alt: string; width?: number; height?: number };
   showHeroInArticle?: boolean;
-  headerImage?: { src: string; alt: string; width?: number; height?: number };
+  headerImage?: { src: string; alt: string; width?: number; height?: number; mobileSrc?: string; mobileWidth?: number; mobileHeight?: number };
 }
 
 const { frontmatter } = Astro.props as { frontmatter: Frontmatter };
@@ -51,7 +51,12 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
 
         {headerImage && (
           <figure class="post-banner rv">
-            <img src={headerImage.src} alt={headerImage.alt} width={headerImage.width} height={headerImage.height} loading="eager" decoding="async" />
+            <picture>
+              {headerImage.mobileSrc && (
+                <source media="(max-width: 600px)" srcset={headerImage.mobileSrc} width={headerImage.mobileWidth} height={headerImage.mobileHeight} />
+              )}
+              <img src={headerImage.src} alt={headerImage.alt} width={headerImage.width} height={headerImage.height} loading="eager" decoding="async" />
+            </picture>
           </figure>
         )}
 

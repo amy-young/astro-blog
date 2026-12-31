@@ -11,6 +11,9 @@ headerImage:
   alt: "Rules go in a hook. Judgment to the model. A woman at a desk studies a gold gem beside a lavender marble loop that sorts green and coral marbles into two cups."
   width: 1600
   height: 582
+  mobileSrc: /assets/images/posts/the-cheapest-part-of-my-loop-never-calls-a-model-header-mobile-v1.webp
+  mobileWidth: 1122
+  mobileHeight: 1402
 hook: ["Rules go in a hook.", "Judgment to the model."]
 ---
 
