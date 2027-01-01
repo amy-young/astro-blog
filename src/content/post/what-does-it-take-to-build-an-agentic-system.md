@@ -4,7 +4,16 @@ title: The three layers most AI agent builds skip
 description: The AI agent stack has a five-layer reference architecture now, and most teams only build the first two. Where the other three layers go missing, and what it costs when they do.
 dateFormatted: Jul 20, 2026
 tags: ["AI Agents", "Agent Architecture", "AI Training", "Evaluation"]
-heroImage: /assets/images/posts/what-does-it-take-to-build-an-agentic-system-hero.webp
+heroImage: /assets/images/posts/what-does-it-take-to-build-an-agentic-system-hero-v2.webp
+showHeroInArticle: false
+headerImage:
+  src: /assets/images/posts/what-does-it-take-to-build-an-agentic-system-header-v1.webp
+  alt: "Build the boring parts on purpose. A woman at a sunlit desk fits a mint glass layer into a three-tier stack, between a violet top tier and an amber base."
+  width: 1600
+  height: 582
+  mobileSrc: /assets/images/posts/what-does-it-take-to-build-an-agentic-system-header-mobile-v1.webp
+  mobileWidth: 1122
+  mobileHeight: 1402
 hook: ["Build the boring parts", "on purpose."]
 ---
 
