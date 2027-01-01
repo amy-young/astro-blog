@@ -1325,9 +1325,10 @@
       max-width: 68ch;
       text-wrap: pretty;
     }
-    /* TRIAL 2027-01-01 (frontmatter largeBody): 17px on phones up to 18.4px on desktop. */
+    /* Post pages only (post.astro adds -lg; project pages keep the base sizes). Adopted
+       2027-01-01 after a one-post trial: body 17px on phones up to 18.4px on desktop. */
     .article-body.article-body-lg { font-size: clamp(1.0625rem, .95rem + .3vw, 1.15rem); }
-    /* Same trial: the description reads as a step up from the body, not a faded step down. */
+    /* The description reads as a step up from the body, not a faded step down. */
     .post-head .post-desc.post-desc-lg { font-size: clamp(1.09rem, .9rem + .5vw, 1.35rem); color: #555; max-width: 58ch; }
     .article-body > * + * { margin-top: 1.15em; }
 

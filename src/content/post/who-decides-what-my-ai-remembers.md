@@ -15,7 +15,6 @@ headerImage:
   mobileWidth: 1122
   mobileHeight: 1402
 hook: ["AI memory can go stale.", "Build a way to catch it."]
-largeBody: true
 ---
 
 This article started with a simple question to my system: where did we leave off?

@@ -39,9 +39,6 @@ const postCollection = defineCollection({
 		// mobileSrc: optional portrait version served at 600px wide and under, where the
 		// wide banner's painted hook drops below a readable size.
 		headerImage: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional(), mobileSrc: z.string().optional(), mobileWidth: z.number().optional(), mobileHeight: z.number().optional() }).optional(),
-		// TRIAL 2027-01-01: larger body text on one post. If adopted, fold into
-		// .article-body and remove this field.
-		largeBody: z.boolean().optional(),
 	}),
 });
 

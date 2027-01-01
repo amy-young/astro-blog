@@ -27,11 +27,10 @@ interface Frontmatter {
   headerFigure?: { src: string; alt: string; width?: number; height?: number };
   showHeroInArticle?: boolean;
   headerImage?: { src: string; alt: string; width?: number; height?: number; mobileSrc?: string; mobileWidth?: number; mobileHeight?: number };
-  largeBody?: boolean;
 }
 
 const { frontmatter } = Astro.props as { frontmatter: Frontmatter };
-const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook, headerFigure, headerImage, largeBody } = frontmatter;
+const { title, description, dateFormatted, updatedFormatted, tags = [], heroImage, showHeroInArticle = true, hook, headerFigure, headerImage } = frontmatter;
 ---
 
 <Layout
@@ -70,7 +69,7 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
           </p>
         )}
 
-        {description && <p class:list={["post-desc rv", { "post-desc-lg": largeBody }]}>{description}</p>}
+        {description && <p class="post-desc post-desc-lg rv">{description}</p>}
 
         {headerFigure && (
           <figure class="post-head-figure rv">
@@ -101,7 +100,7 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
         </figure>
       )}
 
-      <div class:list={["article-body rv", { "article-body-lg": largeBody }]}>
+      <div class="article-body article-body-lg rv">
         <slot />
       </div>
 
