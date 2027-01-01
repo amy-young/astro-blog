@@ -1,10 +1,19 @@
 ---
 layout: ../../layouts/post.astro
-title: Knowledge compounds when you circulate it.
+title: Knowledge compounds when you circulate it
 description: Why writing is how I process ideas, who I hope to connect with, and the case for putting knowledge into circulation instead of letting it sit still.
 dateFormatted: Jul 6, 2026
-heroImage: /assets/images/posts/knowledge-compounds-when-you-circulate-it-hero.webp
-hook: ["Circulation is what", "makes an idea useful."]
+heroImage: /assets/images/posts/knowledge-compounds-when-you-circulate-it-hero-v2.webp
+showHeroInArticle: false
+headerImage:
+  src: /assets/images/posts/knowledge-compounds-when-you-circulate-it-header-v1.webp
+  alt: "Writing clarifies my thinking. Sharing expands it. Two women talk across a library table over a marked-up draft, one circling a passage with a pencil."
+  width: 1600
+  height: 583
+  mobileSrc: /assets/images/posts/knowledge-compounds-when-you-circulate-it-header-mobile-v1.webp
+  mobileWidth: 1122
+  mobileHeight: 1402
+hook: ["Writing clarifies my thinking.", "Sharing expands it."]
 ---
 
 To share what I'm thinking about, find others who are wrestling with the same questions, and learn together. If something here resonates with you, I'd love to hear from you.
