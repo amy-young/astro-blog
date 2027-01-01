@@ -137,7 +137,7 @@
     /* Section header */
     .sh { margin-bottom: clamp(32px, 5vw, 52px); }
     .sh-label { font-size: .805rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
-    .sh-title { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 800; letter-spacing: -.028em; line-height: 1.08; color: var(--ink); margin-bottom: 12px; }
+    .sh-title { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.1rem); font-weight: 800; letter-spacing: -.028em; line-height: 1.08; color: var(--ink); margin-bottom: 12px; }
     .sh-desc  { font-size: 1rem; color: var(--ink-3); max-width: 52ch; line-height: 1.7; }
     .sh-row   { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; }
 
@@ -1060,18 +1060,21 @@
 
     /* --- About readability pass (2027-01-01, Amy) ---
        Scoped to .ab-page (the wrapper in about.astro) so the shared classes
-       (.page-title, .sh-title, .sh-desc) keep their sizes on other pages.
+       (.page-title, .sh-desc) keep their sizes on other pages. .sh-title was
+       enlarged site-wide at the source the same day.
        1. Hero: the portrait column is capped at 320px and the text column takes the
           rest, so the lead reads wider; the portrait aligns with the top of the copy
           (was bottom-aligned, which left it floating beside paragraph three).
        2. More air between the name and the first paragraph.
        3. Body text that was fixed at .78-.95rem now scales with the viewport. */
     .ab-page .ab-hero { grid-template-columns: minmax(0, 1fr) minmax(240px, 320px); gap: clamp(32px, 4vw, 56px); align-items: start; }
-    .ab-page .ab-rail { padding-top: 6px; padding-bottom: 0; }
+    /* Portrait top lines up with "Hi, I'm", not the ABOUT label above it: skip the
+       label's line box (its font-size x line-height 1.6) plus its 12px margin. Keep in
+       step with .page-head .sh-label if that rule changes. */
+    .ab-page .ab-rail { padding-top: calc(clamp(.85rem, .7rem + .3vw, 1rem) * 1.6 + 12px); padding-bottom: 0; }
     .ab-page .ab-leads .page-lead { max-width: 72ch; }
     .ab-page .page-title { margin-bottom: clamp(24px, 2.6vw, 36px); }
     .ab-page .ab-focus { font-size: clamp(.9rem, .84rem + .2vw, 1rem); }
-    .ab-page .sh-title { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.1rem); }
     .ab-page .sh-desc { font-size: clamp(1.02rem, .92rem + .35vw, 1.2rem); max-width: 60ch; }
     .ab-page .ab-story-body { font-size: clamp(1.02rem, .92rem + .35vw, 1.2rem); max-width: 72ch; }
     .ab-page .sys-stat-l { font-size: clamp(.85rem, .8rem + .15vw, .95rem); }
