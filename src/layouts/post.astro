@@ -70,7 +70,7 @@ const { title, description, dateFormatted, updatedFormatted, tags = [], heroImag
           </p>
         )}
 
-        {description && <p class="post-desc rv">{description}</p>}
+        {description && <p class:list={["post-desc rv", { "post-desc-lg": largeBody }]}>{description}</p>}
 
         {headerFigure && (
           <figure class="post-head-figure rv">
