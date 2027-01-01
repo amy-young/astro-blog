@@ -1058,6 +1058,38 @@
     .bg-figure img { width: 100%; height: auto; border-radius: 14px; }
     .bg-cap { font-size: .78rem; line-height: 1.55; color: var(--ink-3); }
 
+    /* --- About readability pass (2027-01-01, Amy) ---
+       Scoped to .ab-page (the wrapper in about.astro) so the shared classes
+       (.page-title, .sh-title, .sh-desc) keep their sizes on other pages.
+       1. Hero: the portrait column is capped at 320px and the text column takes the
+          rest, so the lead reads wider; the portrait aligns with the top of the copy
+          (was bottom-aligned, which left it floating beside paragraph three).
+       2. More air between the name and the first paragraph.
+       3. Body text that was fixed at .78-.95rem now scales with the viewport. */
+    .ab-page .ab-hero { grid-template-columns: minmax(0, 1fr) minmax(240px, 320px); gap: clamp(32px, 4vw, 56px); align-items: start; }
+    .ab-page .ab-rail { padding-top: 6px; padding-bottom: 0; }
+    .ab-page .ab-leads .page-lead { max-width: 72ch; }
+    .ab-page .page-title { margin-bottom: clamp(24px, 2.6vw, 36px); }
+    .ab-page .ab-focus { font-size: clamp(.9rem, .84rem + .2vw, 1rem); }
+    .ab-page .sh-title { font-size: clamp(2rem, 1.4rem + 2.2vw, 3.1rem); }
+    .ab-page .sh-desc { font-size: clamp(1.02rem, .92rem + .35vw, 1.2rem); max-width: 60ch; }
+    .ab-page .ab-story-body { font-size: clamp(1.02rem, .92rem + .35vw, 1.2rem); max-width: 72ch; }
+    .ab-page .sys-stat-l { font-size: clamp(.85rem, .8rem + .15vw, .95rem); }
+    .ab-page .sys-t { font-size: clamp(1.1rem, .98rem + .4vw, 1.3rem); }
+    .ab-page .sys-d { font-size: clamp(.98rem, .9rem + .28vw, 1.12rem); }
+    .ab-page .tk-desc { font-size: clamp(1.02rem, .92rem + .35vw, 1.2rem); }
+    .ab-page .tk-lede { font-size: clamp(1.02rem, .92rem + .32vw, 1.18rem); max-width: 70ch; }
+    .ab-page .tk-point { font-size: clamp(.98rem, .9rem + .28vw, 1.12rem); }
+    .ab-page .award-name { font-size: clamp(1.05rem, .95rem + .32vw, 1.22rem); }
+    .ab-page .award-org { font-size: clamp(.96rem, .88rem + .28vw, 1.1rem); }
+    .ab-page .award-yr { font-size: clamp(.88rem, .82rem + .2vw, .98rem); }
+    .ab-page .bg-cap { font-size: clamp(.86rem, .8rem + .18vw, .95rem); }
+    .ab-page .tag { font-size: clamp(.76rem, .72rem + .12vw, .84rem); }
+    @media (max-width: 860px) {
+      .ab-page .ab-hero { grid-template-columns: 1fr; }
+      .ab-page .ab-rail { padding-top: 0; }
+    }
+
     /* =============================================
        RESUME PAGE — rebuilt 2026-08-14 from the claude.ai/design export
        (Portfolio website_about/Amy Young - Resume_20260814.html, unpacked with
