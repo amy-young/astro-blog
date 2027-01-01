@@ -1444,6 +1444,9 @@
 
     .article-body img { border-radius: 12px; width: 100%; height: auto; }
     .article-body figure { margin: 0; }
+    /* Diagram placed inside the body (markdown <figure class="post-inline-figure">). */
+    .article-body .post-inline-figure { margin-block: 2em; }
+    .article-body .post-inline-figure img { display: block; }
     /* Scoped to the PKA architecture hero only -- the shared reset above stays 0 for
        other figures (e.g. the-system-that-knows-you.md) so this doesn't shift their spacing. */
     .article-body figure.pka-hero-figure { margin-top: 2rem; }

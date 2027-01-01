@@ -8,11 +8,6 @@ tags: ["Claude Code", "AI Agents", "Obsidian", "n8n", "Postgres", "Self-hosted"]
 heroImage: /assets/images/posts/the-system-that-knows-you-hero.webp
 hook: ["Less like software.", "More like a colleague."]
 showHeroInArticle: false
-headerFigure:
-  src: /assets/images/posts/the-system-that-knows-you-knowledge-flow.svg
-  alt: "My personal knowledge system in five steps: capture voice notes, documents and videos; process them by summarizing and filtering out duplicates; store files in folders and thoughts in OpenBrain; synthesize related ideas into wiki pages and briefs; retrieve notes by keyword or meaning. One system for work, ventures and life."
-  width: 1200
-  height: 650
 ---
 
 For most of my career, I've been an entrepreneur, executing projects for clients by finding and working with great people.
@@ -28,6 +23,10 @@ Now I'm building subagents and AI assistants to handle much of that operational 
 ## What it actually is
 
 My PKA (Personal Knowledge Assistant) system is a model-agnostic AI orchestration layer that spans three contexts: my day job at the University of Washington, my personal ventures I'm actively building, and my personal life. It's not a note-taking app or a task manager. It's a system that knows who I am, what I'm working on, and what I need, and acts on that knowledge across every session.
+
+<figure class="post-inline-figure">
+<a href="/assets/images/posts/the-system-that-knows-you-knowledge-flow.svg" target="_blank" rel="noopener" aria-label="Open the diagram full size"><img src="/assets/images/posts/the-system-that-knows-you-knowledge-flow.svg" alt="My personal knowledge system in five steps: capture voice notes, documents and videos; process them by summarizing and filtering out duplicates; store files in folders and thoughts in OpenBrain; synthesize related ideas into wiki pages and briefs; retrieve notes by keyword or meaning. One system for work, ventures and life." width="1200" height="650" loading="lazy" decoding="async" /></a>
+</figure>
 
 I think of it as a **life operating system**: not a product you finish, but infrastructure you build over time. It is, by design, never complete. The longer I invest in it, the better it gets.
 
