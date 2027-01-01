@@ -1238,7 +1238,12 @@
     .wr-feat-media .wr-feat-img-wrap { grid-area: img; align-self: auto; }
     /* Photo inset equally left and right, not flush to the card edge (2027-01-01, Amy).
        The meta row shares the inset so the date lines up with the photo's left edge. */
-    .wr-feat-media { --feat-inset: clamp(20px, 2.4vw, 32px); }
+    .wr-feat-media { --feat-inset: clamp(16px, 2vw, 28px); }
+    /* Image column a little wider than the text (2027-01-01, Amy: larger photo). */
+    @media (min-width: 761px) {
+      .wr-feat.wr-feat-media { grid-template-columns: 1.2fr 1fr; }
+      .wr-feat-media .wr-feat-body { padding-left: 0; }
+    }
     .wr-feat-media .wr-feat-img-wrap { margin-inline: var(--feat-inset); border-radius: 12px; }
     .wr-feat-media .wr-feat-meta { padding-inline: var(--feat-inset); }
     .wr-feat-media .wr-feat-meta { grid-area: meta; }
