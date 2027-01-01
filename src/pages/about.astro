@@ -16,7 +16,11 @@ import Layout from "../layouts/home.astro";
 // Carried over unchanged, still confirmed:
 //  - The CRG Research (1994-2011) / The Body Shop (1996-2009) overlap is correct and
 //    intentional. She ran both concurrently. Do not "fix" the dates.
-//  - "Public Information Specialist" is the real UW title (work/context/communications/
+//  - 2027-01-01 (Amy): new role from Jan 1, "Senior Product Manager, AI Strategy &
+//    Enablement, University of Washington" (title approved by her supervisor). NACC is the
+//    previous role, 2021-2026. Never name "PKA" in career copy: say "agentic AI operating
+//    system". Plan: PKA handoff/role-transition-2027/README.md.
+//  - "Public Information Specialist" was the real UW title at NACC (work/context/communications/
 //    key-contacts.md), so the hero's "Information specialist by title ... and in practice"
 //    does NOT contradict the "Communications & Funding Program Manager" role below it.
 //  - Facts spot-checked against threads: Ubuntu 24.04 (ventures/context/infrastructure.md),
@@ -90,9 +94,10 @@ const TOOLKIT: Tool[] = [
       { k: "VS Code", v: "primary IDE." },
       { k: "Claude Code", v: "skill authoring, memory architecture design, hook-based automation." },
       { k: "Codex and open-source models", v: "used alongside Claude, including self-hosted local models for private-zone work." },
+      { k: "AI software factory", v: "Archon orchestration that turns specs and issues into tested pull requests, with my review before every merge. It builds JobSleuth." },
       { k: "Landscape fluency", v: "evaluated and compared Claude Code, Cursor, and OpenAI Codex on model-switching tradeoffs, ADE positioning, and enterprise vs. personal-plan economics." },
     ],
-    chips: ["VS Code", "Claude Code", "Codex", "Cursor", "Self-hosted models"],
+    chips: ["VS Code", "Claude Code", "Codex", "Archon", "Self-hosted models"],
   },
   {
     title: "Market Research",
@@ -111,11 +116,13 @@ const TOOLKIT: Tool[] = [
     lede: "Sites I design, build, and maintain myself, including this one.",
     points: [
       { k: "Astro", v: "live personal site (amyyoung.me)." },
-      { k: "WordPress", v: "Ollie child theme build for the NACC site rebuild." },
+      { k: "EmDash", v: "the NACC website rebuild, on a shared staging site." },
+      { k: "SharePoint", v: "interactive dashboards and team sites, built with AI." },
+      { k: "WordPress", v: "an Ollie child theme build." },
       { k: "Tailwind CSS", v: "styling layer across builds." },
       { k: "Architecture", v: "site IA, SEO, and AI answer-engine optimization." },
     ],
-    chips: ["Astro", "WordPress", "Tailwind", "SEO / AEO"],
+    chips: ["Astro", "EmDash", "SharePoint", "WordPress", "Tailwind", "SEO / AEO"],
   },
   {
     title: "Communications",
@@ -123,9 +130,10 @@ const TOOLKIT: Tool[] = [
     points: [
       { k: "Marketing stack", v: "20 skills covering copywriting, CRO, email sequences, pricing, offers, PR, and launch." },
       { k: "Content engine", v: "16 skills spanning blog, social, and website drafting, repurposing, and AI-pattern removal." },
-      { k: "Institutional writing", v: "NACC brand-compliant technical communications." },
+      { k: "CRM", v: "HubSpot, and a customized Twenty CRM." },
+      { k: "Institutional writing", v: "NACC brand-compliant technical communications, reports, and presentation templates." },
     ],
-    chips: ["Copywriting", "CRO", "Email", "Technical writing"],
+    chips: ["Copywriting", "CRO", "Email", "HubSpot", "Technical writing"],
   },
   {
     title: "Infrastructure",
@@ -145,7 +153,7 @@ const TOOLKIT: Tool[] = [
 // credentials first, community last.
 const BACKGROUND: Entry[] = [
   {
-    name: "Master of Science in Information Management",
+    name: "Master of Science in Information Management (MSIM)",
     org: "University of Washington. Program and product management, data analytics and business intelligence.",
     yr: "2024",
   },
@@ -156,7 +164,7 @@ const BACKGROUND: Entry[] = [
   },
   {
     name: "Bachelor of Arts, Sociology",
-    org: "University of Minnesota. Focus in research and statistics; research associate for the social psychology and sociology departments.",
+    org: "University of Minnesota. Focus in research and statistics; Research Associate for the Social Psychology and Sociology Departments.",
     yr: "",
   },
   {
@@ -168,7 +176,8 @@ const BACKGROUND: Entry[] = [
 
 // Reverse chronological by start date, so the current role reads first.
 const CAREER: Role[] = [
-  { yr: "2021 — Present", role: "Communications & Funding Program Manager", org: "National Alzheimer's Coordinating Center" },
+  { yr: "2027 — Present", role: "Senior Product Manager, AI Strategy & Enablement", org: "University of Washington" },
+  { yr: "2021 — 2026", role: "Communications & Funding Program Manager", org: "National Alzheimer's Coordinating Center" },
   { yr: "2012 — 2021", role: "Digital Marketing Agency Founder", org: "Zen Cloud Consulting" },
   { yr: "1996 — 2009", role: "Entrepreneur & Franchise Owner", org: "The Body Shop" },
   { yr: "1994 — 2011", role: "VP, Research & Partner", org: "CRG Research" },
@@ -177,7 +186,7 @@ const CAREER: Role[] = [
 
 <Layout
   title="About — Amy Young"
-  description="I integrate AI into organizational workflows, web development, and research, for the Alzheimer's research community and for my own ventures."
+  description="I lead AI strategy and enablement: I build AI systems and train teams to use them, for a university research team and for my own ventures."
 >
 
   <section class="sec">
@@ -187,9 +196,9 @@ const CAREER: Role[] = [
           <div class="sh-label rv">About</div>
           <h1 class="page-title rv">Hi, I'm<br><strong>Amy Young.</strong></h1>
           <div class="ab-leads">
-            <p class="page-lead rv">I work at the intersection of data, product, and communications. Information specialist by title at the National Alzheimer's Coordinating Center, and in practice the person in the data, running funding program management, writing and building the web for the research community, and making the tools that speed all of it up.</p>
+            <p class="page-lead rv">I work at the intersection of data, product, and communications. Today that means AI strategy and enablement at the University of Washington: training a research team to use AI and building the systems they work in. Before that I spent nearly six years at the National Alzheimer's Coordinating Center: information specialist by title, and in practice the person in the data, running funding programs and building the web for the research community.</p>
             <p class="page-lead rv">One thread runs through all of it: curiosity and problem solving. Understanding how things work, why people do what they do, and what becomes possible when you ask the right questions.</p>
-            <p class="page-lead rv">AI agents now tie those threads together. Claude Code is my daily driver, and it lets me take on work I used to coordinate teams to do myself: research, design, build, ship. Underneath it is a model-agnostic system I designed and self-host, including a knowledge graph that turns raw research into something I can query. On top of that: 80+ custom skills and multi-agent routing across my research, content, and ops.</p>
+            <p class="page-lead rv">AI agents now tie those threads together. Claude Code is my daily driver, and it lets me take on work I used to coordinate teams to do myself: research, design, build, ship. Underneath it is a model-agnostic system I designed and self-host, including a knowledge graph that turns raw research into something I can query. On top of that: 80+ custom skills and multi-agent routing across my research, content, and ops. I also run an AI software factory that builds JobSleuth, a job-search app I'm designing with my colleagues as its first users.</p>
             <p class="page-lead rv">It rewards exactly the kind of curious, cross-disciplinary thinking I've practiced my whole life.</p>
           </div>
         </header>
@@ -197,9 +206,9 @@ const CAREER: Role[] = [
         <div class="ab-rail rv">
           <img class="ab-portrait" src="/assets/images/about/amy-young-about.jpg" alt="Amy Young" width="800" height="800">
           <div class="ab-focus">
+            <span>AI Strategy &amp; Enablement</span>
+            <span>Product Management</span>
             <span>AI &amp; Agentic Systems</span>
-            <span>Product Strategy</span>
-            <span>Research &amp; Analytics</span>
           </div>
           <div class="ab-where">Based in<br>Seattle, WA</div>
         </div>
@@ -225,7 +234,7 @@ const CAREER: Role[] = [
             <p>Sociology and Statistics gave me a lens I've never stopped using. People plus data, together. That combination led into market research, cross-functional leadership, and eventually product management, where I could combine analytical thinking with user empathy and strategic vision, across technology, healthcare, education, and beyond. Working across industries gave me a habit of finding unexpected connections, and an appreciation for how much context shapes the way we see problems.</p>
             <p>My work at the National Alzheimer's Coordinating Center brought it all into focus. Supporting the Alzheimer's research community showed me what's at stake when the right people, data, and tools find each other, and what it costs when they don't.</p>
             <p>I went back to UW for a Master of Science in Information Management. I expected it to sharpen the analytics and product side of the work. AI is what I found there, and it has had my full attention ever since.</p>
-            <p>Now, with AI, the work I used to coordinate teams to do, research, design, build, and ship, I'm increasingly doing myself. I spend a lot of time exploring what's possible: building apps, agents, and automated workflows, designing systems that actually work for the people using them.</p>
+            <p>Now, with AI, the work I used to coordinate teams to do, research, design, build, and ship, I'm increasingly doing myself. I spend a lot of time exploring what's possible: building apps, agents, and automated workflows, designing systems that actually work for the people using them. And I teach it: training my team, and coaching people one on one as they build AI operating systems of their own.</p>
             <p class="ab-kicker">What an extraordinary time to be building.</p>
           </div>
 
@@ -346,7 +355,7 @@ const CAREER: Role[] = [
       <div class="sh">
         <div class="sh-label rv">Experience</div>
         <h2 class="sh-title rv">How I got here.</h2>
-        <p class="sh-desc rv">Four stages: research, ownership, agency, and the work I do now.</p>
+        <p class="sh-desc rv">Five stages: research, ownership, agency, research operations, and the work I do now.</p>
       </div>
 
       <div class="cj-list">
