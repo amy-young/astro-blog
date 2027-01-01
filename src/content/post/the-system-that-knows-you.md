@@ -8,6 +8,14 @@ tags: ["Claude Code", "AI Agents", "Obsidian", "n8n", "Postgres", "Self-hosted"]
 heroImage: /assets/images/posts/the-system-that-knows-you-hero.webp
 hook: ["Less like software.", "More like a colleague."]
 showHeroInArticle: false
+headerImage:
+  src: /assets/images/posts/the-system-that-knows-you-header-v1.webp
+  alt: "Less like software. More like a colleague. In a sunlit Seattle office, a woman points at a wall display where voice, document and calendar icons flow into a central database and out to work, ventures and home."
+  width: 1600
+  height: 582
+  mobileSrc: /assets/images/posts/the-system-that-knows-you-header-mobile-v1.webp
+  mobileWidth: 1122
+  mobileHeight: 1402
 ---
 
 For most of my career, I've been an entrepreneur, executing projects for clients by finding and working with great people.
