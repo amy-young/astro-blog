@@ -31,19 +31,33 @@ interface Role {
   points: [string, string][];
 }
 
+// 2027-01-01 (Amy): two entries. NACC ends December 2026; the UW AI role starts
+// January 2027. Title approved by her supervisor. Work done in 2026 (SharePoint,
+// REDCap, templates, report products) stays under NACC so the dates hold up.
 const ROLES: Role[] = [
+  {
+    id: "uw-ai",
+    title: "Senior Product Manager, AI Strategy and Enablement",
+    org: "University of Washington",
+    dates: "January 2027 to present",
+    points: [
+      ["AI enablement", "Lead AI training for the NACC team, built on an AI use survey I designed and ran in REDCap (18 responses). It places staff on a three-level AI fluency scale and shapes a January to May training plan."],
+      ["Coaching and shared tools", "Run one-on-one AI coaching sessions and maintain a shared team skills repository on GitHub, where colleagues contribute their own AI skills through reviewed pull requests."],
+      ["Product management", "Manage the NACC Directory through its transition, including record cleanup and the handover plan, to its scheduled close in March 2027."],
+    ],
+  },
   {
     id: "nacc",
     title: "Public Information Specialist",
     org: "National Alzheimer's Coordinating Center, University of Washington",
-    dates: "March 2021 to present",
+    dates: "March 2021 to December 2026",
     points: [
-      ["Program management", "Help lead the New Investigator Award Program and the NACC Directory for a national research community spanning 37 Alzheimer's Disease Research Centers."],
-      ["Stakeholder engagement", "Maintain relationships across NACC, the ADRC network, the National Institute on Aging, and the wider AD/ADRD research community."],
-      ["Database management", "Manage NACC's researcher database, a 1,600+ field system that powers communications, data platform access, surveys, funding programs, publications, and ADRC leadership opportunities."],
-      ["Communications", "Lead content development for the New Investigator Award Program, the ADRC Research Education Component, development of NACC's new website, naccdata.org, and instructional and support content for the ADRC researcher database and NACC Data Platform onboarding. Previously led communications for the hybrid bi-annual ADRC Meetings from 2021 to 2026, helping grow attendance from 320 to 1,379 and setting a record at every meeting, then trained my successor into the role."],
-      ["Research and dissemination", "Run research studies for the New Investigator Award Program and the Research Education Component (REC) of the national Alzheimer's Disease Research Center (ADRC) network, and present the findings to a national audience. Most recently the REC Programs Survey report (36 of 37 centers responding) to the national REC Steering Committee, and a report on trends in Alzheimer's disease and related dementias among new and early-career investigators at the 2025 Fall ADRC Meeting."],
-      ["AI integration", "Apply AI across the role: content, web development, design, publishing, funding research, workflow automation, and presentations, tuned to a research community where the domain detail has to be right."],
+      ["Program management", "Helped lead the New Investigator Award Program and the NACC Directory for a national research community spanning 37 Alzheimer's Disease Research Centers."],
+      ["Stakeholder engagement", "Maintained relationships across NACC, the ADRC network, the National Institute on Aging, and the wider AD/ADRD research community."],
+      ["Database management", "Managed NACC's researcher database, a 1,600+ field system that powered communications, data platform access, surveys, funding programs, publications, and ADRC leadership opportunities."],
+      ["Communications", "Led content development for the New Investigator Award Program, the ADRC Research Education Component, the redesign of NACC's website, naccdata.org, and instructional and support content for the ADRC researcher database and NACC Data Platform onboarding. Led communications for the hybrid bi-annual ADRC Meetings from 2021 to 2026, helping grow attendance from 320 to 1,379 and setting a record at every meeting, then trained my successor into the role."],
+      ["Research and dissemination", "Ran research studies for the New Investigator Award Program and the Research Education Component (REC) of the national Alzheimer's Disease Research Center (ADRC) network, and presented the findings to a national audience, including the REC Programs Survey report (36 of 37 centers responding) to the national REC Steering Committee, and a report on trends in Alzheimer's disease and related dementias among new and early-career investigators at the 2025 Fall ADRC Meeting."],
+      ["AI-built systems", "Used AI to design and build interactive SharePoint dashboards and team sites, including a planning hub for the national REC Steering Committee; to build an AI funding tracker that scans federal and AD/ADRD funders every weekday and 37 ADRC pilot programs weekly for the NACC newsletter; to design, program, and run REDCap studies; to develop report and presentation templates; and to turn NACC-branded research reports into products. Also applied it to content, web development, publishing, funding research, and workflow automation, tuned to a research community where the domain detail has to be right."],
     ],
   },
   {
@@ -84,6 +98,16 @@ const WORK: Work[] = [
     body: "I helped grow attendance from 320 to 1,379 research professionals between 2021 and 2026 through targeted outreach inside a niche scientific community, setting a record at every bi-annual meeting since 2021. I trained my successor into the role.",
   },
   {
+    name: "My agentic AI operating system",
+    stat: "80+ skills",
+    body: "The AI operating system I run my work, ventures, and life on. Custom Claude Code skills, hooks, and layered memory sit over a self-hosted Postgres knowledge graph with 8,000+ entities, fed by one capture pipeline from meetings, voice notes, videos, and documents. It's the model for the AI operating systems I help learners build in one-on-one training.",
+  },
+  {
+    name: "JobSleuth",
+    stat: "120 PRs merged",
+    body: "A job-search app for research staff moving into new roles, designed with my NACC colleagues as its first users. It's a personal project, and I run it as a product: a PRD for each release, a colleague testing each change, and an install guide written for non-technical users. An AI software factory I run builds it. Agents plan, code, and test each issue, and I review every pull request before it merges.",
+  },
+  {
     name: "amyyoung.me",
     stat: "Ships itself",
     body: "The site you're reading. Astro and Tailwind on the surface, and underneath it the delivery path itself encoded as agent skills: Claude Code skills that carry the design system, gate every change on a type check and a production build, and run the staging-to-production deploy loop. Both versions of this resume ship through it.",
@@ -102,7 +126,7 @@ const SKILLS: SkillGroup[] = [
   {
     name: "Developer Tooling",
     core: ["Claude Code", "VS Code", "Docker"],
-    rest: ["Python API clients", "GitHub CLI", "Cursor", "OpenAI Codex"],
+    rest: ["AI software factory (Archon): specs and issues to tested, reviewed pull requests", "Python API clients", "GitHub CLI", "Cursor", "OpenAI Codex"],
   },
   {
     name: "Market Research",
@@ -117,7 +141,7 @@ const SKILLS: SkillGroup[] = [
   {
     name: "Web Development",
     core: ["Astro", "WordPress", "Tailwind CSS"],
-    rest: ["Claude Design", "Lovable", "Replit", "Information architecture", "SEO and answer-engine optimization"],
+    rest: ["EmDash", "SharePoint dashboards and team sites", "Claude Design", "Replit", "Information architecture", "SEO and answer-engine optimization"],
   },
   {
     name: "Infrastructure",
@@ -127,7 +151,7 @@ const SKILLS: SkillGroup[] = [
   {
     name: "Communication and Design",
     core: ["Copywriting", "Brand design and development", "Institutional technical communications"],
-    rest: ["Email marketing", "CRM development and management (customized Twenty CRM: custom objects and pipelines via its GraphQL API)", "Report and presentation design", "UX/UI", "Training and educational content"],
+    rest: ["Email marketing", "CRM development and management (HubSpot; customized Twenty CRM: custom objects and pipelines via its GraphQL API)", "Report and presentation design", "UX/UI", "Training and educational content"],
   },
 ];
 
@@ -138,8 +162,8 @@ const RECORD: RecordGroup[] = [
   {
     label: "Education",
     items: [
-      { year: "2024", title: "Master of Science, Information Management", body: "University of Washington. Program and Product Management; Data Analytics and Business Intelligence." },
-      { year: "", title: "Bachelor of Arts, Sociology", body: "University of Minnesota. Focus in research and statistics; research associate for the social psychology and sociology departments." },
+      { year: "2024", title: "Master of Science in Information Management (MSIM)", body: "University of Washington. Program and Product Management; Data Analytics and Business Intelligence." },
+      { year: "", title: "Bachelor of Arts, Sociology", body: "University of Minnesota. Focus in research and statistics; Research Associate for the Social Psychology and Sociology Departments." },
     ],
   },
   {
@@ -170,7 +194,7 @@ const RECORD: RecordGroup[] = [
 
 <Layout
   title="Resume — Amy Young"
-  description="I work on an award program and a researcher directory covering 37 national centers, from the communications down to the AI systems underneath."
+  description="Product manager for AI strategy and enablement. I train a research team to use AI, build the systems underneath, and ship my own product with an AI software factory."
 >
   <section class="sec">
     <div class="wrap">
@@ -179,7 +203,7 @@ const RECORD: RecordGroup[] = [
         <header class="page-head">
           <div class="sh-label rv">Resume</div>
           <h1 class="page-title rv">Research operations,<br>data systems,<br><strong>and the AI layer on top.</strong></h1>
-          <p class="page-lead rv">At the National Alzheimer's Coordinating Center, University of Washington, I manage national programs for the Alzheimer's research community, and I build the systems underneath them. An award program, a researcher directory covering 37 centers, an ADRD funding tracker, and a self-hosted AI stack I designed and run myself. Research analyst, presenter, scientific writer, and instructor along the way.</p>
+          <p class="page-lead rv">I'm a product manager for AI strategy and enablement at the University of Washington. I train a research team to use AI and build the systems they work in. From 2021 to 2026, at the National Alzheimer's Coordinating Center, I managed national programs for the Alzheimer's research community: an award program, a researcher directory covering 37 centers, an ADRD funding tracker. On my own, I build JobSleuth, a job-search app, with an AI software factory, and run my own work on an agentic AI operating system I designed.</p>
 
           <div class="rs-actions rv">
             <a class="btn btn-primary" href="/Amy-Young-Resume.pdf" download>
@@ -247,7 +271,7 @@ const RECORD: RecordGroup[] = [
     <div class="wrap">
       <div class="sh">
         <div class="sh-label rv">Selected work</div>
-        <h2 class="sh-title rv">Five that moved the number.</h2>
+        <h2 class="sh-title rv">Seven I'd point at.</h2>
       </div>
 
       <div class="rs-work">
