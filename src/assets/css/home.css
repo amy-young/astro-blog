@@ -1236,11 +1236,17 @@
     .wr-feat:not(.wr-feat-media) .wr-feat-meta { order: 2; padding-bottom: clamp(28px, 4vw, 48px); }
     .wr-feat.wr-feat-media { grid-template-rows: 1fr auto auto 1fr; grid-template-areas: ". body" "img body" "meta body" ". body"; }
     .wr-feat-media .wr-feat-img-wrap { grid-area: img; align-self: auto; }
+    /* Photo inset equally left and right, not flush to the card edge (2027-01-01, Amy).
+       The meta row shares the inset so the date lines up with the photo's left edge. */
+    .wr-feat-media { --feat-inset: clamp(20px, 2.4vw, 32px); }
+    .wr-feat-media .wr-feat-img-wrap { margin-inline: var(--feat-inset); border-radius: 12px; }
+    .wr-feat-media .wr-feat-meta { padding-inline: var(--feat-inset); }
     .wr-feat-media .wr-feat-meta { grid-area: meta; }
     .wr-feat-media .wr-feat-body { grid-area: body; }
     @media (max-width: 760px) {
       .wr-feat.wr-feat-media { grid-template-rows: auto; grid-template-areas: "img" "meta" "body"; }
-      .wr-feat-media .wr-feat-meta { padding-top: 18px; }
+      .wr-feat-media .wr-feat-img-wrap { margin-inline: 0; border-radius: 0; }
+      .wr-feat-media .wr-feat-meta { padding-top: 18px; padding-inline: clamp(28px, 4vw, 48px); }
       .wr-feat-media .wr-feat-body { padding-top: 14px; }
     }
 
