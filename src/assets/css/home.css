@@ -490,7 +490,9 @@
     /* =============================================
        BLOG
     ============================================= */
-    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    /* Card type and spacing scale with the viewport (2027-01-01, Amy: too small on desktop).
+       Shared by /posts and the homepage Writing section. */
+    .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 2vw, 28px); }
     @media (max-width: 860px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 520px) { .blog-grid { grid-template-columns: 1fr; } }
     .blog-card { border-radius: 16px; overflow: hidden; border: 1px solid var(--border); background: var(--bg-white); cursor: pointer; transition: box-shadow .2s; }
@@ -498,15 +500,15 @@
     .blog-img { aspect-ratio: 16/9; overflow: hidden; }
     .blog-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
     .blog-card:hover .blog-img img { transform: scale(1.04); }
-    .blog-body { padding: 16px 18px 20px; }
-    .blog-cat   { font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; }
-    .blog-title { font-size: .95rem; font-weight: 700; letter-spacing: -.01em; line-height: 1.38; color: var(--ink); margin-bottom: 10px; }
+    .blog-body { padding: clamp(16px, 1.6vw, 22px) clamp(18px, 1.8vw, 24px) clamp(20px, 2vw, 26px); }
+    .blog-cat   { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); margin-bottom: 7px; }
+    .blog-title { font-size: clamp(1.05rem, .85rem + .35vw, 1.25rem); font-weight: 700; letter-spacing: -.01em; line-height: 1.38; color: var(--ink); margin-bottom: 10px; text-wrap: pretty; }
     .post-head-figure { margin: 4px 0 22px; }
     .post-head-figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
-    .blog-hook  { font-size: .82rem; line-height: 1.5; color: var(--ink-3); margin: -4px 0 10px; }
+    .blog-hook  { font-size: clamp(.875rem, .78rem + .2vw, 1rem); line-height: 1.5; color: var(--ink-3); margin: -4px 0 10px; text-wrap: pretty; }
     .blog-hook strong { font-weight: 700; color: var(--ink-2); }
     .wr-feat-hook { font-size: 1rem; margin: 0 0 12px; }
-    .blog-meta  { font-size: .72rem; color: var(--ink-4); font-weight: 500; }
+    .blog-meta  { font-size: .8rem; color: var(--ink-4); font-weight: 500; }
 
     /* =============================================
        TESTIMONIALS
