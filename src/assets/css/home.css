@@ -1068,10 +1068,16 @@
        2. More air between the name and the first paragraph.
        3. Body text that was fixed at .78-.95rem now scales with the viewport. */
     .ab-page .ab-hero { grid-template-columns: minmax(0, 1fr) minmax(240px, 320px); gap: clamp(32px, 4vw, 56px); align-items: start; }
-    /* Portrait top lines up with "Hi, I'm", not the ABOUT label above it: skip the
-       label's line box (its font-size x line-height 1.6) plus its 12px margin. Keep in
-       step with .page-head .sh-label if that rule changes. */
-    .ab-page .ab-rail { padding-top: calc(clamp(.85rem, .7rem + .3vw, 1rem) * 1.6 + 12px); padding-bottom: 0; }
+    /* Portrait top lines up with the first lead paragraph ("I work at the..."). The
+       header is flattened with display: contents so its label, title and leads become
+       rows of the .ab-hero grid; the rail then shares the leads' row and starts where
+       they start, at any title size. */
+    .ab-page .ab-hero .page-head { display: contents; }
+    .ab-page .ab-hero .sh-label { grid-column: 1; grid-row: 1; }
+    .ab-page .ab-hero .page-title { grid-column: 1; grid-row: 2; }
+    .ab-page .ab-hero .ab-leads { grid-column: 1; grid-row: 3; }
+    .ab-page .ab-rail { grid-column: 2; grid-row: 3; align-self: start; padding: 0; }
+    .ab-page .ab-hero { row-gap: 0; }
     .ab-page .ab-leads .page-lead { max-width: 72ch; }
     .ab-page .page-title { margin-bottom: clamp(24px, 2.6vw, 36px); }
     .ab-page .ab-focus { font-size: clamp(.9rem, .84rem + .2vw, 1rem); }
@@ -1090,7 +1096,7 @@
     .ab-page .tag { font-size: clamp(.76rem, .72rem + .12vw, .84rem); }
     @media (max-width: 860px) {
       .ab-page .ab-hero { grid-template-columns: 1fr; }
-      .ab-page .ab-rail { padding-top: 0; }
+      .ab-page .ab-rail { grid-column: 1; grid-row: 4; margin-top: clamp(32px, 6vw, 48px); }
     }
 
     /* =============================================
