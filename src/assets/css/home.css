@@ -836,7 +836,9 @@
        placeholders would say less than the words do.
     ============================================= */
     .page-head { display: flex; flex-direction: column; align-items: flex-start; margin-bottom: clamp(36px, 5vw, 60px); }
-    .page-head .sh-label { margin-bottom: 12px; }
+    /* Label and lead scale up on wide screens (2027-01-01, Amy: both read too small
+       under the big title). Shared by /posts, /projects, /about, /resume. */
+    .page-head .sh-label { margin-bottom: 12px; font-size: clamp(.85rem, .7rem + .3vw, 1rem); }
     /* Same light-300 / heavy-800 device the homepage headlines use. */
     .page-title {
       font-family: var(--f);
@@ -846,7 +848,7 @@
       margin: 0 0 18px; text-wrap: balance;
     }
     .page-title strong { font-weight: 800; color: var(--ink); }
-    .page-lead { font-size: clamp(1rem, 1.4vw, 1.12rem); color: var(--ink-3); line-height: 1.65; max-width: 62ch; margin: 0 0 30px; }
+    .page-lead { font-size: clamp(1.06rem, .9rem + .5vw, 1.35rem); color: var(--ink-3); line-height: 1.65; max-width: 62ch; margin: 0 0 30px; }
     .page-stats { width: 100%; max-width: 640px; }
 
     /* Filter */
@@ -1218,6 +1220,15 @@
        narrows the text column back to half-width, tighten to match .feat-desc's intent. */
     .wr-feat-desc { font-size: .95rem; color: var(--ink-3); line-height: 1.65; max-width: 62ch; margin: 0 0 24px; }
     .wr-feat-media .wr-feat-desc { max-width: 40ch; }
+    /* Featured card type scale (2027-01-01). Scoped to .wr-feat so the homepage's
+       .feat-title / .sh-label / .tag keep their sizes. */
+    .wr-feat .sh-label  { font-size: .875rem; }
+    .wr-feat .feat-title { font-size: clamp(1.5rem, 1rem + 1.5vw, 2.25rem); text-wrap: balance; }
+    .wr-feat .wr-feat-hook { font-size: clamp(1.05rem, .9rem + .35vw, 1.25rem); }
+    .wr-feat .wr-feat-desc { font-size: clamp(.95rem, .85rem + .25vw, 1.08rem); }
+    .wr-feat .post-date { font-size: .9rem; }
+    .wr-feat .tag { font-size: .8rem; }
+    .wr-feat .pj-go { font-size: .9rem; }
 
     /* =============================================
        ARTICLE BODY (2026-08-14)
