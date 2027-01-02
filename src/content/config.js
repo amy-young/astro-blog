@@ -47,7 +47,7 @@ const projectCollection = defineCollection({
 	schema: z.object({
 		title: z.string(),
 		description: z.string(),
-		status: z.enum(["active", "building", "shipped"]),
+		status: z.enum(["active", "beta", "building", "shipped"]),
 		category: z.enum(["work", "personal"]),
 		tags: z.array(z.string()).optional(),
 		startDate: z.string().optional(),

@@ -43,6 +43,10 @@ import Layout from "../layouts/home.astro";
 // image caption is now a per-card `mockup` flag rather than tied to "concept", because the travel
 // mockup is still drawn as live product marketing while the card is building.
 //
+// Amy's ruling 2027-01-02: JobSleuth ADDED as card 06, status "beta" (in use, a colleague has a
+// copy), linking its detail page (/project/jobsleuth). Cards 06-09 renumbered 07-10. Card art
+// is Amy's own illustration (jobsleuth-card-v1); the page hero is a tighter crop (jobsleuth-hero-v1).
+//
 // Ordered shipped -> beta -> building -> concept, so the page opens on what actually exists.
 
 type Status = "shipped" | "beta" | "building" | "concept";
@@ -99,26 +103,33 @@ const PROJECTS: Project[] = [
     imgAlt: "Folders for work, writing and home connected to a file box holding 'About me' and 'My routines' cards, with a morning brief checklist, a calendar and a locked folder, beside the line 'Your AI. Built around you.'",
   },
   {
-    no: "06", cat: "Directory", status: "building", name: "Memory Care Center", meta: "Venture build",
+    no: "06", cat: "App", status: "beta", name: "JobSleuth", meta: "Personal build",
+    url: "/project/jobsleuth",
+    desc: "A job-search app that runs on your own computer, through your own Claude account. It finds jobs, scores each one against your background, and drafts a CV and cover letter for the ones you choose. It never applies for you. Built by my software factory with Bun, React and TypeScript, and the code is on GitHub.",
+    img: "/assets/images/projects/jobsleuth-card-v1.webp",
+    imgAlt: "A JobSleuth window listing job matches with fit scores (Research Lead 94, Clinical Analyst 86, Data Manager 78), beside a Review fit panel with skills, pay and location bars, Draft it and Not this one buttons, and CV and cover letter pages behind it.",
+  },
+  {
+    no: "07", cat: "Directory", status: "building", name: "Memory Care Center", meta: "Venture build",
     desc: "I'm building one clear place for Washington families to find memory care, from official state and federal licensing and inspection data. Certification, cost range, Medicaid and inspection history are free on every listing. Families contact only the facility they choose, and their information is never sold or shared. Astro and Postgres with PostGIS, on my own VPS.",
     img: "/assets/images/projects/memory-care-center-hero-v1.webp",
     imgAlt: "A map of Washington with location pins, a memory care listing card showing licensing, Medicaid and inspection history, an inspection records panel and a 'Your choice' card with a lock, beside the line 'Find care. See the full picture.'",
   },
   {
-    no: "07", cat: "Discovery", status: "building", name: "AD/ADRD Research Funding Platform", meta: "Venture build",
+    no: "08", cat: "Discovery", status: "building", name: "AD/ADRD Research Funding Platform", meta: "Venture build",
     desc: "I'm building a funding platform just for Alzheimer's and related dementias research. Opportunities from NIH, foundations and international funders arrive as a digest matched to each researcher's work, with funding trends, funder spotlights and a deadline calendar alongside. Funding information stays free for researchers.",
     img: "/assets/images/projects/adrd-research-funding-hero-v1.webp",
     imgAlt: "An open notebook linking a research profile to a highlighted research opportunity marked 'Match', with a funding trends chart and a desk calendar with deadlines marked, beside the line 'The right funding finds you.'",
   },
   {
-    no: "08", cat: "Mobile", status: "building", name: "Travel Companion App", meta: "Venture build",
+    no: "09", cat: "Mobile", status: "building", name: "Travel Companion App", meta: "Venture build",
     desc: "I'm building one workspace for a whole trip. Every flight, hotel, train, tour and reservation sits in a single itinerary, each marked confirmed, booked or still to book, so planning no longer lives across spreadsheets, browser tabs and inbox searches.",
     img: "/assets/images/projects/travel-companion-hero.png",
     imgAlt: "Landing page design for the travel companion app, showing a trip itinerary with flights, hotels, and bookings tracked by status.",
     mockup: true,
   },
   {
-    no: "09", cat: "Dashboard", status: "concept", name: "Package & Delivery Tracker", meta: "Product Design",
+    no: "10", cat: "Dashboard", status: "concept", name: "Package & Delivery Tracker", meta: "Product Design",
     desc: "I'm exploring one dashboard for every delivery, from every retailer. Forward or connect your order emails, and it pulls out the tracking numbers, follows each carrier and alerts you when something changes. Shaped with caregivers in mind, including adult children managing deliveries for a parent.",
     img: "/assets/images/projects/package-tracker-hero.png",
     imgAlt: "Landing page design for the package tracker, showing a delivery dashboard with packages grouped by in transit, out for delivery, and delivered.",

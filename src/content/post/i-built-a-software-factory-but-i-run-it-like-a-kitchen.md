@@ -52,7 +52,7 @@ Is it the be-all and end-all? Right now, probably not. It still needs policies, 
 
 *Is this one of those lights-out setups?*
 
-No. Mine is small and deliberately supervised. It runs on [Archon](https://github.com/coleam00/Archon), Cole Medin's open-source workflow engine, with the Dynamous community's software factory pack, and right now it's mostly building one project: JobSleuth. Others are lined up next, including a directory of memory care centers.
+No. Mine is small and deliberately supervised. It runs on [Archon](https://github.com/coleam00/Archon), Cole Medin's open-source workflow engine, with the Dynamous community's software factory pack, and right now it's mostly building one project: [JobSleuth](/project/jobsleuth). Others are lined up next, including a directory of memory care centers.
 
 I picked that project for a reason. I work at a research organization at a university, and this fall we were waiting to hear whether our funding would be renewed. If it wasn't, my team and I would be out looking for very targeted jobs, roles in the life sciences that call for specialized skills, and finding a really good match in that market takes a lot of sorting and sifting. I wanted a tool that did the sifting, for my team and for me. It seemed like a great first application for a factory: useful right away, with real stakes and real users.
 

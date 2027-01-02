@@ -20,7 +20,8 @@ import Layout from "./home.astro";
 // 3. Dark mode. The design system is light-only by Amy's ruling 2026-08-14.
 //
 // !! VOCABULARY MISMATCH, unresolved -- flagged to Amy 2026-08-14.
-// This collection's schema allows status: active | building | shipped.
+// This collection's schema allows status: active | beta | building | shipped (beta added
+// 2027-01-02 for JobSleuth, so its page and its /projects card both say Beta).
 // /projects uses a different set: shipped | building | concept.
 // They are also fed by different data: the index is a HARDCODED array in projects.astro,
 // not this collection. Personal Knowledge System is "shipped" on the index and "active"
@@ -30,7 +31,7 @@ import Layout from "./home.astro";
 interface Frontmatter {
   title: string;
   description: string;
-  status: "active" | "building" | "shipped";
+  status: "active" | "beta" | "building" | "shipped";
   category: "work" | "personal";
   tags?: string[];
   startDate?: string;
@@ -48,6 +49,7 @@ const {
 
 const STATUS_LABEL: Record<Frontmatter["status"], string> = {
   active: "Active",
+  beta: "Beta",
   building: "Building",
   shipped: "Shipped",
 };
@@ -56,6 +58,7 @@ const STATUS_LABEL: Record<Frontmatter["status"], string> = {
 // "active" borrows the in-progress accent dot; see the mismatch note above.
 const STATUS_DOT: Record<Frontmatter["status"], string> = {
   active: "building",
+  beta: "beta",
   building: "building",
   shipped: "shipped",
 };
