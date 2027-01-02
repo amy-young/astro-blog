@@ -108,9 +108,9 @@ About five only appeared with real data. For example, when a posting doesn't say
 
 Two were browser interactions no test exercised. One was a requirement written into the issue that never got built, and nothing checked for it.
 
-Then I looked at what the tests run against. JobSleuth's tests never start the real Claude Code, which is the right rule: tests have to be fast, free and safe. Instead, they feed the app pretend answers, scripts of what Claude would say back, written ahead of time. Every one of those 39 scripts was written by hand. None came from Claude itself. The sample job-search folder the tests use is made up too, which it has to be in a public repository, but it was shaped from memory instead of from what my tools actually write.
+Then I looked at what the tests run against. JobSleuth's tests never start the real Claude Code, which is the right rule: tests have to be fast, free and safe. Instead, they feed the app pretend answers, scripts of what Claude would say back, written ahead of time. My coding agents wrote every one of those 39 scripts themselves. None was recorded from the real Claude Code. The sample job-search folder the tests use is made up too, which it has to be in a public repository, but the agents shaped it from what they assumed my tools write, not from what they actually write. The AI was testing the code against its own guesses about reality.
 
-So layer two was strong on hygiene and blind on realism. It checked the code against a world I'd described, and the real world kept disagreeing.
+So layer two was strong on hygiene and blind on realism. It checked the code against a world the agents had imagined, and the real world kept disagreeing.
 
 A test is only as honest as the world it runs in.
 
@@ -120,7 +120,7 @@ A test is only as honest as the world it runs in.
 
 The reviewers already do real work. They sent 84 of 102 items back at least once, and I never had to see any of those problems.
 
-But look at where the review agents sit in Tan's drawing. They work from prose: the policy files, the engineering conventions, the design reference. Prose is layer three. It needs judgment to apply, and a reviewer checking the code against the same hand-written test world gets fooled the same way the tests do, at a higher price. Another reviewer would add cost at a layer that can't see the problem.
+But look at where the review agents sit in Tan's drawing. They work from prose: the policy files, the engineering conventions, the design reference. Prose is layer three. It needs judgment to apply, and a reviewer checking the code against the same imagined test world gets fooled the same way the tests do, at a higher price. Another reviewer would add cost at a layer that can't see the problem.
 
 So the fixes I filed go into layer two, and none of them adds an agent:
 
@@ -145,7 +145,7 @@ I wrote the rule down before I needed it, and I put a date on my task list to re
 
 If you run a factory, or any agent pipeline with a human at the end: count what the human catches. The send-back notes are the cheapest audit you'll ever do, because they're the only place the reason for a rejection is already written down.
 
-If your app uses an AI model, look at how your tests handle it. Tests usually don't call the real model, because that's slow and costs money, so they feed the app pretend answers instead. Find out where those answers came from. If someone wrote them by hand, your tests are checking a guess about what the model will say, not what it actually says. Capture a few real answers and test against those.
+If your app uses an AI model, look at how your tests handle it. Tests usually don't call the real model, because that's slow and costs money, so they feed the app pretend answers instead. Find out where those answers came from. If a person or an agent wrote them ahead of time, your tests are checking a guess about what the model will say, not what it actually says. Capture a few real answers and test against those.
 
 If you're deciding when to trust a pipeline to merge on its own: pick the number first. Then let the count tell you.
 
