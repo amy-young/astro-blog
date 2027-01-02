@@ -436,6 +436,20 @@
     .feat-img-wrap { overflow: hidden; aspect-ratio: 16/9; align-self: center; }
     .feat-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
     .feat-card:hover .feat-img-wrap img { transform: scale(1.05); }
+    /* Wider image column + ground fill (2027-01-02, Amy). The text column sets the card height,
+       so a 16:9 image in a half-width column left bands above and below in the card's own
+       --dark. .feat-img-fill stretches the wrap to the full cell and paints it the image's own
+       ground colour (--feat-ground, set inline per card), so the image blends edge to edge.
+       .feat-img-inset adds padding and rounded corners for an image whose panel should float
+       on that ground (PKA). .feat-img-wide / -r give the image side 1.3fr (left / right). */
+    @media (min-width: 761px) {
+      .feat-card.feat-img-wide   { grid-template-columns: 1.3fr 1fr; }
+      .feat-card.feat-img-wide-r { grid-template-columns: 1fr 1.3fr; }
+    }
+    .feat-img-fill { align-self: stretch; aspect-ratio: auto; background: var(--feat-ground, var(--dark)); display: flex; align-items: center; justify-content: center; }
+    .feat-img-fill img { height: auto; object-fit: contain; }
+    .feat-img-inset { padding: clamp(12px, 2vw, 24px); }
+    .feat-img-inset img { border-radius: 10px; }
     .feat-body { padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; justify-content: center; background: var(--bg-white); }
     .feat-body-dark { background: var(--dark); }
     /* Near-white with a faint purple gradient — for a card whose image is already dark,

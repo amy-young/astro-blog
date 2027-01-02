@@ -216,8 +216,10 @@ const homeWriting = (await getCollection("post"))
            VPS Lab got the same treatment 2026-08-18 once its own image became a dark hero
            graphic too — both cards now use the same "dark image, light text" formula rather
            than being a contrasting light/dark pair. */}
-      <div class="feat-card feat-card-dark rv">
-        <div class="feat-img-wrap"><img src="/assets/images/projects/pka-system-hero-v4.webp" alt="A Knowledge dashboard with Work, Ventures and Life tabs, an AI memory hub linked to JobSleuth, Software Factory, VPS Lab and YouTube Capture, an Agents node drawing on the hub, and a 'What my agents use' panel listing meeting notes, research, projects and decisions."></div>
+      <div class="feat-card feat-card-dark feat-img-wide rv">
+        {/* 2027-01-02: wider image column, ground fill and a homepage crop of the card
+             (pka-system-feature-v1 = hero-v4 with most of its painted frame trimmed). */}
+        <div class="feat-img-wrap feat-img-fill feat-img-inset" style="--feat-ground:#2E0638"><img src="/assets/images/projects/pka-system-feature-v1.webp" alt="A Knowledge dashboard with Work, Ventures and Life tabs, an AI memory hub linked to JobSleuth, Software Factory, VPS Lab and YouTube Capture, an Agents node drawing on the hub, and a 'What my agents use' panel listing meeting notes, research, projects and decisions."></div>
         <div class="feat-body feat-body-tint">
           <div class="feat-cat">Knowledge · Building</div>
           <div class="feat-title">Personal Knowledge System</div>
@@ -225,7 +227,7 @@ const homeWriting = (await getCollection("post"))
           <a href="/project/personal-knowledge-system" class="feat-link">Walk through the build <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
         </div>
       </div>
-      <div class="feat-card feat-card-dark rv">
+      <div class="feat-card feat-card-dark feat-img-wide-r rv">
         {/* Was "ADRD Researcher Community" until 2026-08-06. That label was wrong twice
              over: it implied a Discourse-style community platform Amy never ran, and it
              was conflating the NACC Directory with the ADRD funding platform. Amy's call
@@ -242,7 +244,7 @@ const homeWriting = (await getCollection("post"))
           <div class="feat-desc">Docker and Caddy on a personal VPS: Postgres with pgvector, n8n automation, Vikunja, KaraKeep, and both of my sites, behind Tailscale.</div>
           <a href="/projects" class="feat-link">See the stack <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
         </div>
-        <div class="feat-img-wrap"><img src="/assets/images/projects/vps-lab-hero-v5.webp" alt="Self-Hosted VPS Lab"></div>
+        <div class="feat-img-wrap feat-img-fill" style="--feat-ground:#120127"><img src="/assets/images/projects/vps-lab-hero-v5.webp" alt="Self-Hosted VPS Lab"></div>
       </div>
     </div>
   </section>
