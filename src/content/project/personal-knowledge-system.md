@@ -6,7 +6,17 @@ status: active
 category: personal
 startDate: "2024"
 tags: ["Claude Code", "AI Agents", "Obsidian", "n8n", "Postgres", "Self-hosted"]
-heroImage: /assets/images/projects/pka-system-hero-v3.webp
+heroImage: /assets/images/projects/pka-system-hero-v4.webp
+hook: ["One memory.", "Every agent draws on it."]
+showHeroInArticle: false
+headerImage:
+  src: /assets/images/projects/pka-system-header-v1.webp
+  alt: "Personal Knowledge System. One memory. Every agent draws on it. Beside the title, an AI memory hub linked to JobSleuth, Software Factory, VPS Lab and YouTube Capture, with an Agents node drawing on it."
+  width: 1600
+  height: 582
+  mobileSrc: /assets/images/projects/pka-system-header-mobile-v1.webp
+  mobileWidth: 1122
+  mobileHeight: 1402
 ---
 
 This is the system I built to replace the team I used to assemble by hand. It spans three contexts, work, ventures, and life, and it runs on one architecture: capture everything, process it, store it in one place, synthesize it into something readable, and retrieve it at the lowest cost that answers the question. The map below is that architecture, current as of the last verified date at the bottom.

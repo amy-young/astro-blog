@@ -47,6 +47,10 @@ import Layout from "../layouts/home.astro";
 // copy), linking its detail page (/project/jobsleuth). Cards 06-09 renumbered 07-10. Card art
 // is Amy's own illustration (jobsleuth-card-v1); the page hero is a tighter crop (jobsleuth-hero-v1).
 //
+// 2027-01-02 (Amy): card 02 art replaced by pka-system-hero-v4 (flat dashboard, wordless) and it
+// carries the first card `hook`, printed as text under the title like the /posts cards. Trial on
+// one card; see handoff/project-cards-redesign/README.md in the PKA repo before adding more.
+//
 // Ordered shipped -> beta -> building -> concept, so the page opens on what actually exists.
 
 type Status = "shipped" | "beta" | "building" | "concept";
@@ -66,6 +70,8 @@ interface Project {
   imgAlt?: string;
   /* Card art is a product mockup drawn as live marketing, so it gets the "Design concept" caption. */
   mockup?: boolean;
+  /* Two-line thesis (setup, payoff) printed under the title, same as post cards. */
+  hook?: string[];
 }
 
 const PROJECTS: Project[] = [
@@ -79,8 +85,9 @@ const PROJECTS: Project[] = [
     no: "02", cat: "Knowledge", status: "shipped", name: "Personal Knowledge System", meta: "Personal build",
     desc: "The AI operating system I run my work, ventures, and life on. Meetings, voice notes, YouTube videos, saved links, and documents flow through one n8n pipeline into a self-hosted Postgres brain that has extracted 9,000+ entities and 11,000+ relationships, compiled into a wiki I can read. Claude Code works on top of it as my orchestrator, with 80+ custom skills: it opens each day with a morning brief, closes it with a capture pass, and finds the right file in zero tokens.",
     url: "/project/personal-knowledge-system",
-    img: "/assets/images/projects/pka-system-hero-v3.webp",
-    imgAlt: "A 3D visualization of a glowing neural network rising from a database, styled as the Personal Knowledge System's hero art, with the title 'My personal knowledge + AI operating system.'",
+    img: "/assets/images/projects/pka-system-hero-v4.webp",
+    imgAlt: "A Knowledge dashboard with Work, Ventures and Life tabs, an AI memory hub linked to JobSleuth, Software Factory, VPS Lab and YouTube Capture, an Agents node drawing on the hub, and a 'What my agents use' panel listing meeting notes, research, projects and decisions.",
+    hook: ["One memory.", "Every agent draws on it."],
   },
   {
     no: "03", cat: "Infrastructure", status: "shipped", name: "Self-Hosted VPS Lab", meta: "Self-hosted",
@@ -209,6 +216,9 @@ const FILTERS: [string, string][] = [
                   <span class="pj-status" data-s={p.status}><span class="pj-dot"></span>{STATUS_LABEL[p.status]}</span>
                 </div>
                 <h2 class="pj-name">{p.name}</h2>
+                {p.hook && p.hook.length > 0 && (
+                  <p class="blog-hook pj-hook">{p.hook[0]}{p.hook[1] && <> <strong>{p.hook[1]}</strong></>}</p>
+                )}
                 <p class="pj-desc">{p.desc}</p>
                 <div class="pj-foot">
                   <span class="pj-meta">{p.meta}</span>

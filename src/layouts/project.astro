@@ -39,12 +39,16 @@ interface Frontmatter {
   githubUrl?: string;
   downloadUrl?: string;
   heroImage?: string;
+  hook?: string[];
+  showHeroInArticle?: boolean;
+  headerImage?: { src: string; alt: string; width?: number; height?: number; mobileSrc?: string; mobileWidth?: number; mobileHeight?: number };
 }
 
 const { frontmatter } = Astro.props as { frontmatter: Frontmatter };
 const {
   title, description, status, category,
   tags = [], startDate, liveUrl, githubUrl, downloadUrl, heroImage,
+  hook, showHeroInArticle = true, headerImage,
 } = frontmatter;
 
 const STATUS_LABEL: Record<Frontmatter["status"], string> = {
@@ -81,11 +85,24 @@ const hasActions = Boolean(liveUrl || githubUrl || downloadUrl);
   <article class="sec">
     <div class="wrap">
 
-      <header class="post-head">
+      {/* Title banner and hook, same behaviour as layouts/post.astro (2027-01-02): with a
+          banner the h1 is visually hidden and the banner carries title + hook. */}
+      <header class:list={["post-head", { "has-banner": headerImage }]}>
         <a class="post-back rv" href="/projects">
           <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg>
           Projects
         </a>
+
+        {headerImage && (
+          <figure class="post-banner rv">
+            <picture>
+              {headerImage.mobileSrc && (
+                <source media="(max-width: 600px)" srcset={headerImage.mobileSrc} width={headerImage.mobileWidth} height={headerImage.mobileHeight} />
+              )}
+              <img src={headerImage.src} alt={headerImage.alt} width={headerImage.width} height={headerImage.height} loading="eager" decoding="async" />
+            </picture>
+          </figure>
+        )}
 
         <div class="prj-badges rv">
           <span class="pj-status" data-s={STATUS_DOT[status]}>
@@ -94,7 +111,14 @@ const hasActions = Boolean(liveUrl || githubUrl || downloadUrl);
           <span class="pj-cat">{CATEGORY_LABEL[category]}</span>
         </div>
 
-        <h1 class="post-title rv">{title}</h1>
+        <h1 class:list={["post-title", headerImage ? "sr-only" : "rv"]}>{title}</h1>
+
+        {!headerImage && hook && hook.length > 0 && (
+          <p class="post-hook rv">
+            <span class="hook-setup">{hook[0]}</span>
+            {hook[1] && <> <span class="hook-payoff">{hook[1]}</span></>}
+          </p>
+        )}
 
         <p class="post-desc rv">{description}</p>
 
@@ -131,7 +155,7 @@ const hasActions = Boolean(liveUrl || githubUrl || downloadUrl);
         )}
       </header>
 
-      {heroImage && (
+      {heroImage && showHeroInArticle && (
         <figure class="prj-hero rv">
           <img src={heroImage} alt={`${title} — project hero`} loading="eager" decoding="async" />
         </figure>

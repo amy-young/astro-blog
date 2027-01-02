@@ -55,6 +55,11 @@ const projectCollection = defineCollection({
 		githubUrl: z.string().optional(),
 		downloadUrl: z.string().optional(),
 		heroImage: z.string().optional(),
+		// Same three fields as the post collection, with the same meaning (added 2027-01-02,
+		// first adopter personal-knowledge-system). heroImage stays the wordless card image.
+		hook: z.array(z.string()).min(1).max(2).optional(),
+		showHeroInArticle: z.boolean().optional(),
+		headerImage: z.object({ src: z.string(), alt: z.string(), width: z.number().optional(), height: z.number().optional(), mobileSrc: z.string().optional(), mobileWidth: z.number().optional(), mobileHeight: z.number().optional() }).optional(),
 	}),
 });
 
