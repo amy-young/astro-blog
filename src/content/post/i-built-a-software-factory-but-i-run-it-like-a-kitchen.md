@@ -4,17 +4,17 @@ title: I built a software factory, but I run it like a kitchen
 description: "What building my own AI engineering department taught me about trust, and why one in ten changes still needed me."
 dateFormatted: Dec 30, 2026
 tags: ["Software Factory", "AI Agents", "Claude Code", "Testing", "Archon"]
-heroImage: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-hero-v2.webp
+heroImage: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-hero-v3.webp
 showHeroInArticle: false
 headerImage:
-  src: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-header-v1.webp
-  alt: "Automate the work. Keep the judgment. A chef plates sushi with tweezers at the pass while her kitchen team rolls, slices and cooks behind her."
+  src: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-header-v2.webp
+  alt: "Automate the work. Never outsource taste. A chef plates sushi with tweezers at the pass while her kitchen team rolls, slices and cooks behind her."
   width: 1600
   height: 582
-  mobileSrc: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-header-mobile-v1.webp
+  mobileSrc: /assets/images/posts/i-built-a-software-factory-but-i-run-it-like-a-kitchen-header-mobile-v2.webp
   mobileWidth: 1122
   mobileHeight: 1402
-hook: ["Automate the work.", "Keep the judgment."]
+hook: ["Automate the work.", "Never outsource taste."]
 ---
 
 
