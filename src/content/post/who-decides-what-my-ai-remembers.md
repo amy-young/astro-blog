@@ -4,14 +4,14 @@ title: Who decides what AI remembers?
 description: "Two recent critiques of Claude Code's auto-memory say the defaults pile up stale instructions that get treated as current. They're right. Here's how my system decides what gets remembered, the two places it was weakest, and what my first audit turned up."
 dateFormatted: Nov 2, 2026
 tags: ["Memory", "Context Engineering", "PKA System", "Claude Code"]
-heroImage: /assets/images/posts/who-decides-what-my-ai-remembers-hero-v4.webp
+heroImage: /assets/images/posts/who-decides-what-my-ai-remembers-hero-v5.webp
 showHeroInArticle: false
 headerImage:
-  src: /assets/images/posts/who-decides-what-my-ai-remembers-header-v2.webp
-  alt: "AI memory can go stale. Build a way to catch it. Under a brass lamp at a wooden card catalog, a woman seen from behind holds up an index card showing a faded gray house beside a bright lavender one under an autumn tree."
+  src: /assets/images/posts/who-decides-what-my-ai-remembers-header-v3.webp
+  alt: "AI memory can go stale. Build a way to catch it. Under a brass lamp at a wooden card catalog, a woman seen from behind holds up an index card: an AI chip with a clock, an arrow, then an AI chip with a check mark."
   width: 1600
   height: 728
-  mobileSrc: /assets/images/posts/who-decides-what-my-ai-remembers-header-mobile-v2.webp
+  mobileSrc: /assets/images/posts/who-decides-what-my-ai-remembers-header-mobile-v3.webp
   mobileWidth: 1122
   mobileHeight: 1402
 hook: ["AI memory can go stale.", "Build a way to catch it."]
