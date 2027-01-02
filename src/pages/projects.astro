@@ -48,8 +48,9 @@ import Layout from "../layouts/home.astro";
 // is Amy's own illustration (jobsleuth-card-v1); the page hero is a tighter crop (jobsleuth-hero-v1).
 //
 // 2027-01-02 (Amy): card 02 art replaced by pka-system-hero-v4 (flat dashboard, wordless) and it
-// carries the first card `hook`, printed as text under the title like the /posts cards. Trial on
-// one card; see handoff/project-cards-redesign/README.md in the PKA repo before adding more.
+// carries the first card `hook`, printed as text under the title like the /posts cards. Card 03
+// (VPS Lab) followed the same day with vps-lab-hero-v6 and its own hook. See
+// handoff/project-cards-redesign/README.md in the PKA repo before adding more.
 //
 // Ordered shipped -> beta -> building -> concept, so the page opens on what actually exists.
 
@@ -93,8 +94,9 @@ const PROJECTS: Project[] = [
     no: "03", cat: "Infrastructure", status: "shipped", name: "Self-Hosted VPS Lab", meta: "Self-hosted",
     desc: "The always-on server behind my AI operating system, and one I set up, secure, and run myself. One VPS replaced five subscriptions: Docker and Caddy host my Postgres knowledge base with pgvector, n8n pipelines that turn documents and videos into notes, a customized Twenty CRM, Vikunja, KaraKeep, my website and its contact-form backend, and my slide hosting. Caddy is the only public entry point, every other service stays on localhost, Tailscale handles private access, and a weekly security audit lands in my inbox.",
     url: "/project/self-hosted-vps-lab",
-    img: "/assets/images/projects/vps-lab-hero-v5.webp",
-    imgAlt: "Title card reading 'A server you control beats five tools you don't,' over a labeled grid of services running on the box (Caddy, Docker, n8n, OpenBrain, Vikunja, Tailscale, KaraKeep) and a diagram of a VPS connecting to cloud servers.",
+    img: "/assets/images/projects/vps-lab-hero-v6.webp",
+    imgAlt: "A server in the middle linked to six labelled tiles: Website, Automation and AI memory on the left, Tasks, Bookmarks and CRM on the right, with one Public entry above, Private access below, and a Weekly security check badge.",
+    hook: ["My tools. My data.", "A server I control."],
   },
   {
     no: "04", cat: "Automation", status: "shipped", name: "YouTube Capture Pipeline", meta: "Personal build",

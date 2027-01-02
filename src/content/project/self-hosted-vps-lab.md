@@ -6,7 +6,17 @@ status: shipped
 category: personal
 startDate: "2026"
 tags: ["Docker", "Caddy", "Self-Hosted", "n8n", "PostgreSQL"]
-heroImage: /assets/images/projects/vps-lab-hero-v5.webp
+heroImage: /assets/images/projects/vps-lab-hero-v6.webp
+hook: ["My tools. My data.", "A server I control."]
+showHeroInArticle: false
+headerImage:
+  src: /assets/images/projects/vps-lab-header-v1.webp
+  alt: "Self-Hosted VPS Lab. My tools. My data. A server I control. Beside the title, a server linked to six service tiles, with one public entry above and private access below."
+  width: 1600
+  height: 582
+  mobileSrc: /assets/images/projects/vps-lab-header-mobile-v1.webp
+  mobileWidth: 1122
+  mobileHeight: 1402
 ---
 
 ## What it actually is
